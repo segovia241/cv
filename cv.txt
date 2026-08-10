@@ -1,0 +1,237 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{parskip}
+\usepackage{multicol}
+
+% Compact margins
+\geometry{left=1.5cm, right=1.5cm, top=1.2cm, bottom=1.2cm}
+
+% Color theme
+\definecolor{harvardcrimson}{RGB}{165, 28, 48}
+\definecolor{darkgray}{RGB}{80, 80, 80}
+
+% Section format
+\titleformat{\section}
+{\large\bfseries\color{harvardcrimson}}
+{}
+{0em}
+{}[\titlerule]
+
+% Lists
+\setlist[itemize]{leftmargin=*, nosep}
+\setlist[enumerate]{leftmargin=*, nosep}
+
+% Hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=harvardcrimson,
+    urlcolor=harvardcrimson,
+    citecolor=harvardcrimson
+}
+
+\begin{document}
+
+% HEADER
+\begin{center}
+    {\Huge\bfseries Joaquín Miguel Segovia Mejía}\\[0.2cm]
+    
+    \faPhone\ +51 951291338 \quad 
+    \faEnvelope\ \href{mailto:segovia.network@gmail.com}{segovia.network@gmail.com} \\
+    \faLinkedin\ \href{https://linkedin.com/in/segovia-joaquin}{linkedin.com/in/segovia-joaquin} \quad
+    \faGlobe\ \href{https://segoviaweb.online}{segoviaweb.online} \quad
+    \faGithub\ \href{https://github.com/segovia241}{github.com/segovia241} \\[0.2cm]
+    
+    \textbf Villa María del Triunfo, Lima, Perú, 15809 \quad
+\end{center}
+
+% PERFIL PROFESIONAL
+\section*{Perfil Profesional}
+Soy un Desarrollador Full Stack y estudiante de Ingeniería de Software, con experiencia práctica en todo el proceso de desarrollo de aplicaciones, desde el análisis de requisitos hasta el despliegue y mantenimiento. Me apasiona desarrollar \textbf{aplicaciones web} que sean escalables, rápidas y confiables, así como diseñar arquitecturas sólidas que se adapten a las necesidades del usuario.
+
+Disfruto trabajar con tecnologías modernas para crear soluciones útiles e innovadoras. Me considero un \textbf{colaborador entusiasta}, con habilidades de \textbf{resolución de problemas} y \textbf{mentoría}, apoyando a otros en la comprensión de desafíos técnicos.
+
+Estoy interesado en continuar mi crecimiento profesional, aprender de nuevos desafíos y contribuir a equipos de desarrollo donde pueda agregar valor y seguir mejorando mis habilidades.
+
+% EXPERIENCIA PROFESIONAL
+\section*{Experiencia Profesional}
+
+\noindent\textbf{Desarrollador de Software Interno} \\
+\textit{Veterinaria Rodríguez} --- Lima, Perú \hfill \textbf{Febrero 2025 -- Julio 2025}\\
+\begin{itemize}
+  \item Desarrollé un sistema interno de gestión con .NET y SQL Server para administrar clientes, citas, inventario y reportes.
+  \item Responsable del mantenimiento del sistema, actualizaciones, copias de seguridad y soporte técnico al personal.
+  \item Implementé soluciones que mejoraron la eficiencia operativa de la clínica veterinaria.
+\end{itemize}
+
+\vspace{0.5em}
+
+\noindent\textbf{Desarrollador Full Stack} \\
+\textit{Devhire} --- Remoto, Perú \hfill \textbf{Abril 2024 -- Junio 2024}\\
+\begin{itemize}
+  \item Mejoré el rendimiento de una aplicación empresarial y su SEO en 60\% implementando \textbf{renderizado del lado del servidor}.
+  \item Desarrollé funciones de autenticación segura y búsquedas dinámicas con \textbf{interfaces accesibles}, aumentando la interacción del usuario en 35\%.
+  \item Participé en el diseño de soluciones escalables y de alto rendimiento usando AWS, Azure y tecnologías modernas, reduciendo la latencia en 25\%.
+\end{itemize}
+
+\vspace{0.5em}
+
+\noindent\textbf{Desarrollador Backend} \\
+\textit{CampusRoom} --- Remoto, Perú \hfill \textbf{Enero 2024 -- Marzo 2024}\\
+\begin{itemize}
+  \item Diseñé e implementé APIs REST seguras con autenticación JWT, utilizadas por más de 500 desarrolladores y usuarios activos.
+  \item Optimicé consultas a la base de datos, mejorando el rendimiento en 30\% y asegurando la escalabilidad para el crecimiento de la plataforma.
+  \item Documenté APIs y brindé \textbf{soporte} a mi equipo, compartiendo mejores prácticas y ofreciendo \textbf{mentoría}.
+\end{itemize}
+
+% PROYECTOS
+\section*{Proyectos}
+
+\noindent\textbf{Aplicación Móvil de Traducción de Lenguaje de Señas} \\
+\textit{Rol: Full Stack Developer} --- Lima, Perú \hfill \textbf{Septiembre 2025 -- Octubre 2025}\\
+\begin{itemize}
+  \item Desarrollé una aplicación móvil que utiliza la cámara para traducir lenguaje de señas a texto en tiempo real.
+  \item Implementé funcionalidad para subir archivos de video y traducirlos a texto usando NestJS, Python y NextJS.
+  \item Creé una solución innovadora que mejora la accesibilidad y comunicación para la comunidad sorda.
+\end{itemize}
+
+\vspace{0.5em}
+
+\noindent\textbf{Sistema de Gestión de Inventario} \\
+\textit{Rol: Full Stack Developer} --- Lima, Perú \hfill \textbf{Mayo 2025 -- Agosto 2025}\\
+\begin{itemize}
+  \item Desarrollé una aplicación de escritorio multiplataforma con sincronización en tiempo real usando tecnologías innovadoras.
+  \item Mejoré la eficiencia operativa en 40\% gracias a \textbf{interfaces accesibles} y un diseño más \textbf{responsivo}.
+  \item Reduje errores manuales en 30\% mediante la automatización de flujos de trabajo.
+\end{itemize}
+
+\vspace{0.5em}
+
+\noindent\textbf{Aplicación de Gestión de Tareas} \\
+\textit{Rol: Full Stack Developer} --- Lima, Perú \hfill \textbf{Enero 2025 -- Abril 2025}\\
+\begin{itemize}
+  \item Creé una aplicación de escritorio moderna con \textbf{interfaces responsivas} y alto rendimiento usando frameworks actuales.
+  \item Implementé autenticación segura y arquitectura basada en microservicios, colaborando en el diseño técnico.
+  \item Aumenté la productividad en 25\% con módulos de gestión de cuentas y seguridad, también brindando \textbf{soporte a desarrolladores}.
+\end{itemize}
+
+% EDUCACIÓN
+\section*{Educación}
+\begin{itemize}
+    \item \textbf{Bachiller en Ingeniería de Software (en progreso)} \hfill \textbf{2021 -- 2026}\\
+    \textit{Universidad Tecnológica del Perú}, Lima, Perú\\
+    \textbf{Cursos Principales:} Programación Orientada a Objetos, Algoritmos y Estructuras de Datos, Desarrollo Web, JavaScript Avanzado, Bases de Datos, Business Intelligence, Calidad de Software, Gestión de Proyectos, Sistemas Operativos, Redes, Seguridad de la Información, Inteligencia Artificial.
+\end{itemize}
+
+% CERTIFICACIONES
+\section*{Certificaciones}
+\begin{itemize}
+    \item \textbf{Machine Learning con Python} \hfill \textbf{2024}\\
+    \textit{Universidad Nacional de Ingeniería (UNI)}, Lima, Perú\\
+    Experiencia práctica en aprendizaje supervisado y no supervisado, evaluación de modelos y uso de librerías Python como scikit-learn, pandas y matplotlib.
+    
+    \item \textbf{Programación Python Intermedia} \hfill \textbf{2024}\\
+    \textit{Universidad Nacional de Ingeniería (UNI)}, Lima, Perú\\
+    Refuerzo de habilidades en POO, gestión de módulos, manejo de errores, operaciones con archivos y optimización de algoritmos.
+    
+    \item \textbf{SQL Server - Bases de Datos Avanzadas} \hfill \textbf{2024}\\
+    \textit{Universidad Nacional de Ingeniería (UNI)}, Lima, Perú\\
+    Formación avanzada en SQL: procedimientos almacenados, triggers, optimización de consultas, indexación y seguridad de bases de datos.
+\end{itemize}
+
+% IDIOMAS
+\section*{Idiomas}
+\begin{itemize}
+    \item \textbf{Español:} Nativo
+    \item \textbf{Inglés:} B1 (Intermedio)
+\end{itemize}
+
+% HABILIDADES
+\section*{Habilidades}
+
+\textbf{Lenguajes de Programación:}
+\begin{multicols}{2}
+\begin{itemize}
+    \item Java
+    \item TypeScript
+    \item Python
+    \item Rust
+    \item PHP
+    \item JavaScript
+    \item C\#
+\end{itemize}
+\end{multicols}
+
+\textbf{Frameworks \& Librerías:}
+\begin{multicols}{2}
+\begin{itemize}
+    \item Spring Boot
+    \item Next.js
+    \item React
+    \item FastAPI
+    \item Django
+    \item NestJS
+\end{itemize}
+\end{multicols}
+
+\textbf{Bases de Datos:}
+\begin{multicols}{3}
+\begin{itemize}
+    \item PostgreSQL
+    \item MySQL
+    \item SQL Server
+\end{itemize}
+\end{multicols}
+
+\textbf{Herramientas \& Plataformas:}
+\begin{multicols}{3}
+\begin{itemize}
+    \item Git
+    \item Docker
+    \item Power BI
+    \item Excel
+    \item AWS
+    \item Azure
+\end{itemize}
+\end{multicols}
+
+\textbf{Arquitecturas \& Prácticas:}
+\begin{multicols}{3}
+\begin{itemize}
+    \item APIs REST
+    \item Microservicios
+    \item Autenticación JWT
+    \item Server-Side Rendering (SSR)
+\end{itemize}
+\end{multicols}
+
+\textbf{Metodologías:}
+\begin{multicols}{3}
+\begin{itemize}
+    \item Agile
+    \item Scrum
+    \item Kanban
+\end{itemize}
+\end{multicols}
+
+\vspace{0.5em}
+
+\textbf{Habilidades Blandas:}
+\begin{multicols}{3}
+\begin{itemize}
+    \item Comunicación clara
+    \item Trabajo en equipo
+    \item Responsabilidad
+    \item Adaptabilidad
+    \item Orientación a resultados
+\end{itemize}
+\end{multicols}
+
+\end{document}
